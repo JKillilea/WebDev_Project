@@ -75,6 +75,7 @@ p {
     font-style: italic;
     font-style: bold;
     color: royalblue;
+    text-shadow: 3px 3px 1px lightgrey;
 }
 
 #contact-link {
