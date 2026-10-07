@@ -68,3 +68,17 @@ p {
     font-weight: bold;
     color: royalblue;
 }
+
+#name {
+    font-size: 120%;
+    font-weight: bold;
+    font-style: italic;
+    font-style: bold;
+    color: royalblue;
+}
+
+#contact-link {
+    color: royalblue;
+    font-weight: bold;
+    text-decoration-style: wavy;
+}
