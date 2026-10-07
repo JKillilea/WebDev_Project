@@ -5,6 +5,7 @@ body {
 h1 {
     color: royalblue;
     font-family: "Fjalla One", sans-serif;
+    margin: 0;
 }
 
 #main-header h1 {
@@ -24,8 +25,16 @@ h2 {
     padding: 16px 32px;
 }
 
-section {
+body > header {
     padding: 16px 32px;
+}
+
+main {
+    padding: 16px 32px;
+}
+
+section {
+    padding-bottom: 16px;
 }
 
 nav {
@@ -46,5 +55,16 @@ ul {
 }
 
 li::marker {
+    color: royalblue;
+    font-style: normal;
+}
+
+p {
+    margin-top: 0;
+}
+
+.country {
+    font-style: italic;
+    font-weight: bold;
     color: royalblue;
 }
