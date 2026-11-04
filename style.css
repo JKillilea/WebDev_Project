@@ -31,7 +31,7 @@ h2 {
 #main-header {
     width: 100%;
     height: 600px;
-    background-image: url("/images/mountain.jpg");
+    background-image: url("images/mountain.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     padding: 0;
