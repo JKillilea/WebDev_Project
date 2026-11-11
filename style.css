@@ -54,15 +54,17 @@ section {
 
 nav {
     padding: 16px;
-    background-color: lightgrey;
-    color: royalblue;
+    /* background-color: lightgrey; */
+    /* color: royalblue; */
+    background-color: royalblue;
+    color: white;
     font-size: 20px;
 }
 
 nav a {
     text-decoration: none;
     font-weight: bold;
-    color: royalblue;
+    color: white;
 }
 
 ul {
