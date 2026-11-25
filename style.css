@@ -53,18 +53,31 @@ section {
 }
 
 nav {
-    padding: 16px;
-    /* background-color: lightgrey; */
-    /* color: royalblue; */
+    display: flex;
+    flex-direction: row;
     background-color: royalblue;
     color: white;
     font-size: 20px;
 }
 
 nav a {
+    padding: 15px;
+    border-left: 1px solid white;
+    border-right: 1px solid white;
+    display: block;
+    height: 100%;
     text-decoration: none;
     font-weight: bold;
     color: white;
+
+    transition: 
+        color 100ms ease-in-out, 
+        background-color 100ms ease-in-out;
+}
+
+nav a:hover {
+    background-color: white;
+    color: royalblue;
 }
 
 ul {
@@ -102,12 +115,9 @@ p {
 }
 
 .testimonial {
-    width: 75%;
-    max-width: 600px;
     padding: 5%;
-    border: 2px solid lightgrey;
+    /* border: 2px solid lightgrey; */
     border-radius: 10px;
-    margin-bottom: 15px;
 
     box-shadow: 0 5px 10px 5px lightgrey;
 }
@@ -115,4 +125,44 @@ p {
 .testimonial img {
     width: 100%;
     border-radius: 5px;
+}
+
+#testimonials {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2vw;
+    width: 100%;
+}
+
+@media all and (max-width: 600px) {
+    .testimonial {
+        width: 100%;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    #main-header h1 {
+        white-space: wrap;
+    }
+}
+
+@media all and (min-width: 601px) and (max-width: 1024px) {
+    .testimonial {
+        min-width: 30vw;
+        max-width: 35vw;
+    }
+
+    #main-header h1 {
+        white-space: wrap;
+    }
+}
+
+@media all and (min-width: 1025px) {
+    .testimonial {
+        min-width: 15vw;
+        max-width: 20vw;
+    }
 }
