@@ -29,8 +29,9 @@
                 <label for="email">Email Address</label>
                 <input type="email" name="email" id="email" required="true" />
                 
-                <label for="phone">Phone Number</label>
-                <input type="tel" name="phone" id="phone" required="true" />
+                <label for="phone">Phone Number<br>
+                <small>Format: XXX-XXX-XXXX</small></label>
+                <input type="tel" name="phone" id="phone" pattern="\d{3}-\d{3}-\d{4}" required="true" />
 
                 <label for="message">Message</label>
                 <textarea name="message" id="message" required="true"></textarea>

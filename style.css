@@ -191,6 +191,12 @@ span#name {
     resize: vertical;
 }
 
+#contact-form small {
+    color: black;
+    font-family: "Times New Roman", serif;
+    font-size: 1.2rem;
+}
+
 #contact-form input[type=submit] {
     color: white;
     background-color: royalblue;
